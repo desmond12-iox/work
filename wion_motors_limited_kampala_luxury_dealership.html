@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wion Motors Limited | Kampala Luxury Dealership</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --gold: #d4af37;
+        --dark: #0b0d10;
+        --card: #181c24;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background: var(--dark);
+        color: #e9edf3;
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+      }
+      .navbar,
+      .bg-card {
+        background: rgba(11, 13, 16, 0.96) !important;
+      }
+      .text-gold {
+        color: var(--gold) !important;
+      }
+      .btn-gold {
+        background: var(--gold);
+        border-color: var(--gold);
+        color: var(--dark);
+        font-weight: 700;
+      }
+      .btn-gold:hover {
+        background: #e8c860;
+        border-color: #e8c860;
+        color: var(--dark);
+      }
+      .hero {
+        min-height: 700px;
+        background:
+          linear-gradient(
+            90deg,
+            rgba(11, 13, 16, 0.96),
+            rgba(11, 13, 16, 0.65)
+          ),
+          url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85")
+            center/cover;
+      }
+      section {
+        padding: 80px 0;
+      }
+      .section-dark {
+        background: var(--card);
+      }
+      .card {
+        background: var(--card);
+        border-color: rgba(255, 255, 255, 0.1);
+        color: #fff;
+      }
+      .form-control,
+      .form-select {
+        background: #101318;
+        border-color: rgba(255, 255, 255, 0.12);
+        color: #fff;
+      }
+      .form-control:focus,
+      .form-select:focus {
+        background: #101318;
+        border-color: var(--gold);
+        color: #fff;
+        box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.15);
+      }
+      .form-control::placeholder {
+        color: #8d96a3;
+      }
+      .ratio img,
+      .vehicle-img,
+      .gallery-img {
+        object-fit: cover;
+      }
+      .gallery-item {
+        cursor: pointer;
+        position: relative;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+      }
+      .gallery-item:after {
+        content: "";
+        position: absolute;
+        inset: 50% 0 0;
+        background: linear-gradient(transparent, rgba(11, 13, 16, 0.95));
+      }
+      .gallery-item .caption {
+        position: absolute;
+        z-index: 2;
+        top: auto;
+        left: 16px;
+        bottom: 12px;
+        width: auto;
+        height: auto;
+      }
+      .modal-content {
+        background: var(--card);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+      }
+    </style>
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#mainNav">
+    <nav
+      id="mainNav"
+      class="navbar navbar-expand-lg navbar-dark fixed-top border-bottom border-secondary border-opacity-25"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home"
+          ><span class="badge rounded-circle bg-warning text-dark me-2">W</span
+          >WION <span class="text-gold">MOTORS</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="nav" class="collapse navbar-collapse">
+          <div class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <a class="nav-link" href="#inventory">Inventory</a
+            ><a class="nav-link" href="#gallery">Gallery</a>
+            <a class="nav-link" href="#about">About</a
+            ><a class="nav-link" href="#location">Visit Us</a>
+            <a class="btn btn-gold btn-sm ms-lg-2" href="#contact"
+              >Book a Test Drive</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero d-flex align-items-center">
+      <div class="container pt-5">
+        <span
+          class="badge text-bg-dark border border-warning border-opacity-25 mb-3"
+          ><i class="bi bi-star-fill text-gold me-1"></i>4.2 Google Rating · 36
+          Reviews</span
+        >
+        <h1 class="display-3 fw-bold mb-3">
+          Drive Distinction in<br /><span class="text-gold"
+            >the Heart of Kampala.</span
+          >
+        </h1>
+        <p class="lead text-light text-opacity-75 col-lg-7">
+          Luxury SUVs, executive sedans and rugged 4x4s, inspected and ready at
+          Ntinda–Kisaasi Road.
+        </p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-gold btn-lg" href="#inventory"
+            >Explore Inventory <i class="bi bi-arrow-right ms-1"></i
+          ></a>
+          <a
+            class="btn btn-outline-light btn-lg"
+            href="https://wa.me/256705195389"
+            target="_blank"
+            ><i class="bi bi-whatsapp text-success me-1"></i> WhatsApp</a
+          >
+        </div>
+        <div
+          class="d-flex gap-5 border-top border-secondary border-opacity-25 mt-5 pt-4"
+        >
+          <div>
+            <h3 class="fw-bold mb-0">100%</h3>
+            <small class="text-secondary">Inspected</small>
+          </div>
+          <div>
+            <h3 class="fw-bold text-gold mb-0">7 Days</h3>
+            <small class="text-secondary">Open Weekly</small>
+          </div>
+          <div>
+            <h3 class="fw-bold mb-0">Fast</h3>
+            <small class="text-secondary">URA Transfer</small>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="inventory" class="section-dark">
+      <div class="container">
+        <div
+          class="d-flex flex-column flex-md-row justify-content-between align-md-items-end gap-3 mb-4"
+        >
+          <div>
+            <small class="text-gold fw-bold text-uppercase"
+              >Curated Showroom Fleet</small
+            >
+            <h2 class="fw-bold">Featured Vehicles</h2>
+          </div>
+          <div id="filters" class="btn-group btn-group-sm flex-wrap">
+            <button class="btn btn-gold active" data-filter="all">All</button>
+            <button class="btn btn-outline-secondary" data-filter="suv">
+              SUVs
+            </button>
+            <button class="btn btn-outline-secondary" data-filter="sedan">
+              Sedans
+            </button>
+            <button class="btn btn-outline-secondary" data-filter="pickup">
+              Pickups
+            </button>
+          </div>
+        </div>
+        <div id="vehicle-grid" class="row g-4">
+          <div class="col-md-6 col-lg-4 vehicle-card" data-category="suv">
+            <div class="card h-100 overflow-hidden">
+              <img class="vehicle-img w-100" height="220" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Toyota Land Cruiser Prado TX" />
+              <div class="card-body">
+                <h5 class="card-title">Toyota Land Cruiser Prado TX</h5>
+                <h5 class="text-gold">UGX 185M</h5>
+                <div class="d-flex justify-content-between small text-secondary border-top border-secondary border-opacity-25 pt-3"><span>2018</span><span>64,000 km</span><span>Automatic</span></div>
+              </div>
+              <div class="card-footer border-secondary d-grid d-sm-flex gap-2">
+                <button class="btn btn-outline-light btn-sm flex-grow-1" data-bs-toggle="modal" data-bs-target="#bookingModal" data-vehicle="2018 Toyota Land Cruiser Prado TX">Test Drive</button>
+                <a class="btn btn-success btn-sm flex-grow-1" target="_blank" rel="noopener" href="https://wa.me/256705195389?text=Hello%20Wion%20Motors%2C%20I%27m%20interested%20in%20the%202018%20Toyota%20Land%20Cruiser%20Prado%20TX%20listed%20at%20UGX%20185M."><i class="bi bi-whatsapp"></i> WhatsApp</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 vehicle-card" data-category="sedan">
+            <div class="card h-100 overflow-hidden">
+              <img class="vehicle-img w-100" height="220" src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Mercedes-Benz C200 AMG" />
+              <div class="card-body">
+                <h5 class="card-title">Mercedes-Benz C200 AMG</h5>
+                <h5 class="text-gold">UGX 118M</h5>
+                <div class="d-flex justify-content-between small text-secondary border-top border-secondary border-opacity-25 pt-3"><span>2017</span><span>52,000 km</span><span>Automatic</span></div>
+              </div>
+              <div class="card-footer border-secondary d-grid d-sm-flex gap-2">
+                <button class="btn btn-outline-light btn-sm flex-grow-1" data-bs-toggle="modal" data-bs-target="#bookingModal" data-vehicle="2017 Mercedes-Benz C200 AMG">Test Drive</button>
+                <a class="btn btn-success btn-sm flex-grow-1" target="_blank" rel="noopener" href="https://wa.me/256705195389?text=Hello%20Wion%20Motors%2C%20I%27m%20interested%20in%20the%202017%20Mercedes-Benz%20C200%20AMG%20listed%20at%20UGX%20118M."><i class="bi bi-whatsapp"></i> WhatsApp</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 vehicle-card" data-category="suv">
+            <div class="card h-100 overflow-hidden">
+              <img class="vehicle-img w-100" height="220" src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Toyota Harrier Hybrid" />
+              <div class="card-body">
+                <h5 class="card-title">Toyota Harrier Hybrid</h5>
+                <h5 class="text-gold">UGX 105M</h5>
+                <div class="d-flex justify-content-between small text-secondary border-top border-secondary border-opacity-25 pt-3"><span>2017</span><span>58,500 km</span><span>e-CVT</span></div>
+              </div>
+              <div class="card-footer border-secondary d-grid d-sm-flex gap-2">
+                <button class="btn btn-outline-light btn-sm flex-grow-1" data-bs-toggle="modal" data-bs-target="#bookingModal" data-vehicle="2017 Toyota Harrier Hybrid">Test Drive</button>
+                <a class="btn btn-success btn-sm flex-grow-1" target="_blank" rel="noopener" href="https://wa.me/256705195389?text=Hello%20Wion%20Motors%2C%20I%27m%20interested%20in%20the%202017%20Toyota%20Harrier%20Hybrid%20listed%20at%20UGX%20105M."><i class="bi bi-whatsapp"></i> WhatsApp</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 vehicle-card" data-category="suv">
+            <div class="card h-100 overflow-hidden">
+              <img class="vehicle-img w-100" height="220" src="https://images.unsplash.com/photo-1626668893632-6f3a4466d22f?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Subaru Forester XT" />
+              <div class="card-body">
+                <h5 class="card-title">Subaru Forester XT</h5>
+                <h5 class="text-gold">UGX 74M</h5>
+                <div class="d-flex justify-content-between small text-secondary border-top border-secondary border-opacity-25 pt-3"><span>2016</span><span>71,000 km</span><span>Lineartronic</span></div>
+              </div>
+              <div class="card-footer border-secondary d-grid d-sm-flex gap-2">
+                <button class="btn btn-outline-light btn-sm flex-grow-1" data-bs-toggle="modal" data-bs-target="#bookingModal" data-vehicle="2016 Subaru Forester XT">Test Drive</button>
+                <a class="btn btn-success btn-sm flex-grow-1" target="_blank" rel="noopener" href="https://wa.me/256705195389?text=Hello%20Wion%20Motors%2C%20I%27m%20interested%20in%20the%202016%20Subaru%20Forester%20XT%20listed%20at%20UGX%2074M."><i class="bi bi-whatsapp"></i> WhatsApp</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 vehicle-card" data-category="pickup">
+            <div class="card h-100 overflow-hidden">
+              <img class="vehicle-img w-100" height="220" src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Toyota Hilux Revo" />
+              <div class="card-body">
+                <h5 class="card-title">Toyota Hilux Revo</h5>
+                <h5 class="text-gold">UGX 142M</h5>
+                <div class="d-flex justify-content-between small text-secondary border-top border-secondary border-opacity-25 pt-3"><span>2019</span><span>68,000 km</span><span>Automatic</span></div>
+              </div>
+              <div class="card-footer border-secondary d-grid d-sm-flex gap-2">
+                <button class="btn btn-outline-light btn-sm flex-grow-1" data-bs-toggle="modal" data-bs-target="#bookingModal" data-vehicle="2019 Toyota Hilux Revo">Test Drive</button>
+                <a class="btn btn-success btn-sm flex-grow-1" target="_blank" rel="noopener" href="https://wa.me/256705195389?text=Hello%20Wion%20Motors%2C%20I%27m%20interested%20in%20the%202019%20Toyota%20Hilux%20Revo%20listed%20at%20UGX%20142M."><i class="bi bi-whatsapp"></i> WhatsApp</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 vehicle-card" data-category="sedan">
+            <div class="card h-100 overflow-hidden">
+              <img class="vehicle-img w-100" height="220" src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="BMW 530i M-Sport" />
+              <div class="card-body">
+                <h5 class="card-title">BMW 530i M-Sport</h5>
+                <h5 class="text-gold">UGX 135M</h5>
+                <div class="d-flex justify-content-between small text-secondary border-top border-secondary border-opacity-25 pt-3"><span>2018</span><span>49,000 km</span><span>Automatic</span></div>
+              </div>
+              <div class="card-footer border-secondary d-grid d-sm-flex gap-2">
+                <button class="btn btn-outline-light btn-sm flex-grow-1" data-bs-toggle="modal" data-bs-target="#bookingModal" data-vehicle="2018 BMW 530i M-Sport">Test Drive</button>
+                <a class="btn btn-success btn-sm flex-grow-1" target="_blank" rel="noopener" href="https://wa.me/256705195389?text=Hello%20Wion%20Motors%2C%20I%27m%20interested%20in%20the%202018%20BMW%20530i%20M-Sport%20listed%20at%20UGX%20135M."><i class="bi bi-whatsapp"></i> WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="text-center mb-4">
+          <small class="text-gold fw-bold text-uppercase"
+            >Visual Experience</small
+          >
+          <h2 class="fw-bold">Showroom Gallery</h2>
+        </div>
+        <div id="gallery-grid" class="row g-3">
+          <div class="col-sm-6 col-lg-4">
+            <button class="gallery-item ratio ratio-4x3 rounded-3 overflow-hidden border-0 p-0 w-100 text-start" data-bs-toggle="modal" data-bs-target="#galleryModal" data-gallery-title="Ntinda–Kisaasi Showroom" data-gallery-src="chevrolet-consorcio.jpg">
+              <img class="gallery-img" src="chevrolet-consorcio.jpg" alt="Chevrolet at the Ntinda–Kisaasi Showroom" />
+              <span class="caption"><small class="text-gold text-uppercase">Showroom</small><span class="d-block h6 mb-0">Ntinda–Kisaasi Showroom</span></span>
+            </button>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <button class="gallery-item ratio ratio-4x3 rounded-3 overflow-hidden border-0 p-0 w-100 text-start" data-bs-toggle="modal" data-bs-target="#galleryModal" data-gallery-title="SUV &amp; 4x4 Lineup" data-gallery-src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&amp;fit=crop&amp;w=800&amp;q=80">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="SUV and 4x4 lineup" />
+              <span class="caption"><small class="text-gold text-uppercase">SUVs</small><span class="d-block h6 mb-0">SUV &amp; 4x4 Lineup</span></span>
+            </button>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <button class="gallery-item ratio ratio-4x3 rounded-3 overflow-hidden border-0 p-0 w-100 text-start" data-bs-toggle="modal" data-bs-target="#galleryModal" data-gallery-title="Luxury Sedan Collection" data-gallery-src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&amp;fit=crop&amp;w=800&amp;q=80">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Luxury sedan collection" />
+              <span class="caption"><small class="text-gold text-uppercase">Sedans</small><span class="d-block h6 mb-0">Luxury Sedan Collection</span></span>
+            </button>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <button class="gallery-item ratio ratio-4x3 rounded-3 overflow-hidden border-0 p-0 w-100 text-start" data-bs-toggle="modal" data-bs-target="#galleryModal" data-gallery-title="Customer Handover" data-gallery-src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&amp;fit=crop&amp;w=800&amp;q=80">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Customer vehicle handover" />
+              <span class="caption"><small class="text-gold text-uppercase">Handovers</small><span class="d-block h6 mb-0">Customer Handover</span></span>
+            </button>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <button class="gallery-item ratio ratio-4x3 rounded-3 overflow-hidden border-0 p-0 w-100 text-start" data-bs-toggle="modal" data-bs-target="#galleryModal" data-gallery-title="Leather Cabin Detailing" data-gallery-src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=800&amp;q=80">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Leather car cabin detailing" />
+              <span class="caption"><small class="text-gold text-uppercase">Sedans</small><span class="d-block h6 mb-0">Leather Cabin Detailing</span></span>
+            </button>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <button class="gallery-item ratio ratio-4x3 rounded-3 overflow-hidden border-0 p-0 w-100 text-start" data-bs-toggle="modal" data-bs-target="#galleryModal" data-gallery-title="Evening Showroom" data-gallery-src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=800&amp;q=80">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Evening showroom" />
+              <span class="caption"><small class="text-gold text-uppercase">Showroom</small><span class="d-block h6 mb-0">Evening Showroom</span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-dark">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <img
+              class="img-fluid rounded-4 border border-secondary"
+              src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=900&q=80"
+              alt="Wion Motors showroom"
+            />
+          </div>
+          <div class="col-lg-7">
+            <small class="text-gold fw-bold text-uppercase"
+              >About Wion Motors</small
+            >
+            <h2 class="fw-bold mb-3">
+              Trusted Quality Imports & Local Trade-Ins
+            </h2>
+            <p class="text-light text-opacity-75">
+              Conveniently located on Ntinda–Kisaasi Road, Wion Motors combines
+              executive dealership standards with friendly, transparent Ugandan
+              customer care. Every vehicle receives a multi-point mechanical and
+              chassis inspection.
+            </p>
+            <div class="row g-3 mt-2">
+              <div class="col-sm-6">
+                <div class="card h-100 p-3">
+                  <i class="bi bi-shield-check fs-3 text-gold"></i>
+                  <h6 class="mt-2">Verified Inspections</h6>
+                  <small class="text-secondary"
+                    >Mileage and mechanical history checked.</small
+                  >
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="card h-100 p-3">
+                  <i class="bi bi-arrow-repeat fs-3 text-gold"></i>
+                  <h6 class="mt-2">Trade-In & Financing</h6>
+                  <small class="text-secondary"
+                    >Flexible upgrades and bank asset financing.</small
+                  >
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="card h-100 p-3">
+                  <i class="bi bi-person-wheelchair fs-3 text-gold"></i>
+                  <h6 class="mt-2">Accessible Showroom</h6>
+                  <small class="text-secondary"
+                    >Step-free access and customer parking.</small
+                  >
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="card h-100 p-3">
+                  <i class="bi bi-file-earmark-check fs-3 text-gold"></i>
+                  <h6 class="mt-2">URA Support</h6>
+                  <small class="text-secondary"
+                    >Registration, plates and insurance assistance.</small
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location">
+      <div class="container">
+        <div class="text-center mb-5">
+          <small class="text-gold fw-bold text-uppercase"
+            >Visit Our Showroom</small
+          >
+          <h2 class="fw-bold">Location & Inquiries</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="card p-4 h-100">
+              <img
+                class="img-fluid rounded-3 border border-secondary mb-4"
+                src="chevrolet-consorcio.jpg"
+                alt="Chevrolet at the Wion Motors Ntinda-Kisaasi showroom"
+              />
+              <div class="d-flex justify-content-between mb-4">
+                <strong>Showroom Status</strong
+                ><span id="status" class="badge text-bg-secondary"
+                  >Checking…</span
+                >
+              </div>
+              <p>
+                <i class="bi bi-geo-alt text-gold me-2"></i
+                ><strong>Address</strong><br /><span class="text-secondary"
+                  >Ntinda–Kisaasi Road, Kampala</span
+                >
+              </p>
+              <p>
+                <i class="bi bi-clock text-gold me-2"></i><strong>Hours</strong
+                ><br /><span class="text-secondary"
+                  >Monday–Sunday, 8:00 AM–6:00 PM</span
+                >
+              </p>
+              <p>
+                <i class="bi bi-phone text-gold me-2"></i
+                ><strong>Phone / WhatsApp</strong><br /><a
+                  class="text-white"
+                  href="tel:+256705195389"
+                  >0705 195389</a
+                >
+              </p>
+              <iframe
+                class="w-100 rounded-3 border-0"
+                height="230"
+                loading="lazy"
+                src="https://www.google.com/maps?q=Ntinda+Kisaasi+Road+Kampala+Uganda&output=embed"
+              ></iframe>
+            </div>
+          </div>
+          <div id="contact" class="col-lg-7">
+            <div class="card p-4 p-md-5 h-100">
+              <h3 class="fw-bold">Schedule a Test Drive</h3>
+              <p class="text-secondary">
+                Our sales advisor will confirm your appointment.
+              </p>
+              <form id="contact-form">
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <label class="form-label">Full Name *</label
+                    ><input
+                      id="cust-name"
+                      class="form-control"
+                      required
+                      placeholder="Your name"
+                    />
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="form-label">Phone / WhatsApp *</label
+                    ><input
+                      id="cust-phone"
+                      class="form-control"
+                      required
+                      placeholder="0705 195389"
+                    />
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="form-label">Vehicle</label
+                    ><select id="cust-vehicle" class="form-select">
+                      <option>Toyota Land Cruiser Prado TX</option>
+                      <option>Mercedes-Benz C200 AMG Line</option>
+                      <option>Toyota Harrier Hybrid</option>
+                      <option>Subaru Forester XT</option>
+                      <option>Toyota Hilux Revo</option>
+                      <option>BMW 530i M-Sport</option>
+                    </select>
+                  </div>
+                  <div class="col-sm-6">
+                    <label class="form-label">Preferred Date</label
+                    ><input id="cust-date" type="date" class="form-control" />
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Notes</label
+                    ><textarea
+                      id="cust-notes"
+                      class="form-control"
+                      rows="3"
+                      placeholder="Trade-in or financing requirements"
+                    ></textarea>
+                  </div>
+                  <div class="col-12 d-grid d-sm-flex gap-2">
+                    <button class="btn btn-gold flex-grow-1" type="submit">
+                      Request Appointment
+                    </button>
+                    <button
+                      id="whatsapp-form"
+                      class="btn btn-outline-light"
+                      type="button"
+                    >
+                      <i class="bi bi-whatsapp text-success"></i> Send via
+                      WhatsApp
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-top border-secondary border-opacity-25 py-4">
+      <div
+        class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"
+      >
+        <strong>WION MOTORS LIMITED</strong
+        ><small class="text-secondary">Ntinda–Kisaasi Rd · 0705 195389</small>
+        <small class="text-secondary"
+          >&copy; <span id="year"></span> Wion Motors</small
+        >
+      </div>
+    </footer>
+
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-3">
+          <div class="modal-header border-secondary">
+            <div>
+              <small class="text-gold">VIP APPOINTMENT</small>
+              <h4 class="modal-title">Book a Test Drive</h4>
+            </div>
+            <button
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <form id="booking-form" class="modal-body">
+            <input type="hidden" id="modal-vehicle" />
+            <p id="modal-vehicle-label" class="text-gold small"></p>
+            <label class="form-label">Name *</label
+            ><input id="modal-name" class="form-control mb-3" required />
+            <label class="form-label">Phone *</label
+            ><input id="modal-phone" class="form-control mb-3" required />
+            <label class="form-label">Preferred Time</label
+            ><input
+              id="modal-time"
+              class="form-control mb-3"
+              placeholder="Tomorrow at 11:00 AM"
+            />
+            <button class="btn btn-gold w-100" type="submit">
+              Confirm Test Drive
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="toast" class="toast text-bg-dark border border-warning">
+        <div class="toast-body">
+          <i class="bi bi-check-circle-fill text-success me-2"></i
+          ><span id="toast-message"></span>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function showToast(message) {
+        document.getElementById("toast-message").textContent = message;
+        bootstrap.Toast.getOrCreateInstance(document.getElementById("toast"), {
+          delay: 4000,
+        }).show();
+      }
+      document.getElementById("filters").addEventListener("click", (event) => {
+        const button = event.target.closest("[data-filter]");
+        if (!button) return;
+        document.querySelectorAll("#filters button").forEach((filter) => {
+          filter.className = "btn btn-outline-secondary";
+        });
+        button.className = "btn btn-gold active";
+        document.querySelectorAll(".vehicle-card").forEach((card) => {
+          card.hidden =
+            button.dataset.filter !== "all" &&
+            card.dataset.category !== button.dataset.filter;
+        });
+      });
+      document
+        .getElementById("bookingModal")
+        .addEventListener("show.bs.modal", (event) => {
+          const vehicle = event.relatedTarget.dataset.vehicle;
+          document.getElementById("modal-vehicle").value = vehicle;
+          document.getElementById("modal-vehicle-label").textContent =
+            `Vehicle: ${vehicle}`;
+        });
+      document
+        .getElementById("galleryModal")
+        .addEventListener("show.bs.modal", (event) => {
+          document.getElementById("galleryModalTitle").textContent =
+            event.relatedTarget.dataset.galleryTitle;
+          document.getElementById("galleryModalImage").src =
+            event.relatedTarget.dataset.gallerySrc;
+        });
+      document
+        .getElementById("contact-form")
+        .addEventListener("submit", (e) => {
+          e.preventDefault();
+          showToast(
+            `Thank you ${document.getElementById("cust-name").value}. Our advisor will contact you shortly.`,
+          );
+          e.target.reset();
+        });
+      document.getElementById("whatsapp-form").addEventListener("click", () => {
+        const text = encodeURIComponent(
+          `Hello Wion Motors,\nName: ${document.getElementById("cust-name").value}\nPhone: ${document.getElementById("cust-phone").value}\nVehicle: ${document.getElementById("cust-vehicle").value}\nDate: ${document.getElementById("cust-date").value}\nNotes: ${document.getElementById("cust-notes").value}`,
+        );
+        window.open(`https://wa.me/256705195389?text=${text}`, "_blank");
+      });
+      document
+        .getElementById("booking-form")
+        .addEventListener("submit", (e) => {
+          e.preventDefault();
+          bootstrap.Modal.getOrCreateInstance(
+            document.getElementById("bookingModal"),
+          ).hide();
+          showToast(
+            `Test drive request sent for ${document.getElementById("modal-vehicle").value}.`,
+          );
+          e.target.reset();
+        });
+      const now = new Date(
+        new Date().toLocaleString("en-US", { timeZone: "Africa/Kampala" }),
+      );
+      const isOpen = now.getHours() >= 8 && now.getHours() < 18;
+      document.getElementById("status").textContent = isOpen
+        ? "Open Now"
+        : "Closed Now";
+      document.getElementById("status").className =
+        `badge ${isOpen ? "text-bg-success" : "text-bg-warning"}`;
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+    <div class="modal fade" id="galleryModal" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-secondary">
+            <h5 id="galleryModalTitle" class="modal-title"></h5>
+            <button
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body p-2">
+            <img
+              id="galleryModalImage"
+              class="w-100 rounded"
+              alt="Gallery preview"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
